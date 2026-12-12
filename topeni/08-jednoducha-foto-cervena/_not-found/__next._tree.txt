@@ -1,2 +1,2 @@
-:HL["/webdomov-sablony/topeni/08-jednoducha-foto-cervena/_next/static/chunks/179mw9dwknx9h.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"id-gtvh64zMeQghpd_mCo"}
+:HL["/webdomov-sablony/topeni/08-jednoducha-foto-cervena/_next/static/chunks/0ni9hwsvz84zd.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"IBvp-XZrE6EwqEbLK7xH1"}

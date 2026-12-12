@@ -1,2 +1,2 @@
-:HL["/webdomov-sablony/topeni/08-jednoducha-foto-zelena/_next/static/chunks/15v3gpl3uk-rg.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"7MkJw665y_mlRsozn-Bbh"}
+:HL["/webdomov-sablony/topeni/08-jednoducha-foto-zelena/_next/static/chunks/0kn14krtlmfny.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"HYNWmUszqBGUrjm18P_UR"}
