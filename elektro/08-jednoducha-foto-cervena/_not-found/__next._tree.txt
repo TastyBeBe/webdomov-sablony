@@ -1,0 +1,2 @@
+:HL["/webdomov-sablony/elektro/08-jednoducha-foto-cervena/_next/static/chunks/1uu7xsvp6kwt6.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"bzFS3ERG9iKPq6tm72fuP"}
