@@ -1,0 +1,2 @@
+:HL["/webdomov-sablony/stavby/08-jednoducha-foto-zluta/_next/static/chunks/0xyd79r_qx0lf.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"G6F2SLy1SaRSLdH_dssRa"}
