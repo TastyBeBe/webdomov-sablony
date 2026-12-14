@@ -3,4 +3,4 @@
 :HL["/webdomov-sablony/stavby/08-jednoducha-foto-zluta/_next/static/media/geist_latin_ext.p.3mmlhcns4y7c0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/webdomov-sablony/stavby/08-jednoducha-foto-zluta/_next/static/media/jost_latin-s.p.2csanl8cs02r-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/webdomov-sablony/stavby/08-jednoducha-foto-zluta/_next/static/media/jost_latin_ext.p.0dguglgc-iz4q.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"kontakt","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"G6F2SLy1SaRSLdH_dssRa"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"kontakt","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"8JiM6CDU0h0Gtdtxi152j"}

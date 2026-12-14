@@ -1,6 +1,6 @@
-:HL["/webdomov-sablony/autoservis/08-jednoducha-foto/_next/static/chunks/0dr80i608ply0.css","style"]
+:HL["/webdomov-sablony/autoservis/08-jednoducha-foto/_next/static/chunks/0xqzf51aqj7fz.css","style"]
 :HL["/webdomov-sablony/autoservis/08-jednoducha-foto/_next/static/media/geist_latin-s.p.3rd3ws2mg35i0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/webdomov-sablony/autoservis/08-jednoducha-foto/_next/static/media/geist_latin_ext.p.3mmlhcns4y7c0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/webdomov-sablony/autoservis/08-jednoducha-foto/_next/static/media/jost_latin-s.p.2csanl8cs02r-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/webdomov-sablony/autoservis/08-jednoducha-foto/_next/static/media/jost_latin_ext.p.0dguglgc-iz4q.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"o-nas","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"HEB6mOdVxsrbXccSvgNVh"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"o-nas","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"6ubaWMAu9FQRPaKT2MLvU"}
